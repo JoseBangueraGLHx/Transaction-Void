@@ -1,9 +1,10 @@
 import { Layout, Menu } from "antd";
 import { HomeOutlined, RightOutlined, LeftOutlined } from "@ant-design/icons";
+import { SIDEBAR_CONFIG, COLORS_SIDEBAR } from "../../constants/menu";
 
 const { Sider } = Layout;
 
-/* Constantes extraidas para configuración */
+/* Constantes extraidas para configuración 
 
 // Configuración del sidebar
 const SIDEBAR_CONFIG = {
@@ -19,7 +20,7 @@ const COLORS = {
   background: "#141414",
   toggleButton: "#262626",
   text: "#fff",
-};
+};*/
 
 // Items del menú
 const MENU_ITEMS = [{ key: "1", icon: <HomeOutlined />, label: "Home", disabled: false }];
@@ -42,13 +43,13 @@ const ToggleButton = ({ collapsed, onClick }) => (
       style={{
         width: collapsed ? "64px" : "100%",
         height: SIDEBAR_CONFIG.toggleButtonHeight,
-        background: COLORS.toggleButton,
+        background: COLORS_SIDEBAR.toggleButton,
         borderRadius: "8px",
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
         cursor: "pointer",
-        color: COLORS.text,
+        color: COLORS_SIDEBAR.text,
         transition: "all 0.3s ease",
       }}
     >
@@ -71,7 +72,7 @@ const Sidebar = ({ collapsed, setCollapsed }) => {
         left: 0,
         top: SIDEBAR_CONFIG.headerHeight,
         bottom: 0,
-        background: COLORS.background,
+        background: COLORS_SIDEBAR.background,
         zIndex: 1000,
       }}
     >
